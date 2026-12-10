@@ -7,8 +7,10 @@ Para ello, se ha diseñado una arquitectura modular que integra los principales 
 | | |
 |---|---|
 | **Trabajo** | Trabajo Fin de Grado |
+| **Título** | *Simulación de Fluidos Incompresibles mediante Técnicas Explícitas-Implícitas con SPH* |
 | **Titulación** | Grado en Ingeniería Informática y Tecnologías Virtuales, Universidad Loyola |
 | **Autor** | Lucía Palomar Sánchez |
+| **Tutor** | Juan José Perea Rodríguez |
 | **Año** | 2026 |
 | **Tecnologías** | Python 3.10 · NumPy · Numba · VPython · Matplotlib · RealFlow (posprocesado) |
 
